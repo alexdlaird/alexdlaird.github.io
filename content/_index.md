@@ -9,7 +9,7 @@ description: "Staff Engineer at Twilio, open source maintainer, builder of devel
 The complete ngrok agent for Python: programmatic tunnels for ingress, inspection, webhooks, demos, and APIs (also see [java-ngrok](https://java-ngrok.alexlaird.com/))
 {{< /project-card >}}
 
-{{< project-card icon="📅" name="Helium" url="https://github.com/HeliumEdu" badge-url="https://app.heliumedu.com" badge-img="https://img.shields.io/badge/Launch-App-4285F4?logo=googlechrome&logoColor=white" badge-alt="Launch App" >}}
+{{< project-card icon="📅" name="Helium" url="https://github.com/inertlabs" badge-url="https://app.heliumedu.com" badge-img="https://img.shields.io/badge/Launch-App-4285F4?logo=googlechrome&logoColor=white" badge-alt="Launch App" >}}
 A free, open-source student planner I've been developing since 2009 — color-coded classes & homework, track grades, take notes. Available as a backend API with web & mobile apps
 {{< /project-card >}}
 
